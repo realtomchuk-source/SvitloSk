@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-11-28T18:47:30.621285+02:00",
+  "last_run": "2026-11-28T19:02:30.586534+02:00",
   "last_success_site": "2026-04-10T12:16:19.240066+03:00",
-  "last_site_hash": "9ae0bfa885ebce6a633807983912ef85",
+  "last_site_hash": "19564914db02aed54e05ad1fc81bff24",
   "current_source": "site",
   "override_until": null,
   "override_interval_minutes": null,
-  "last_html_hash": "db9a5215b27ce0ae2e3bece31014aa30",
+  "last_html_hash": "9f1c6a31535949742f204092454b0460",
   "last_img_url": "https://hoe.com.ua/page/pogodinni-vidkljuchennja"
 }
