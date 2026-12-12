@@ -1,16 +1,16 @@
 {
-  "last_sync": "2026-12-12T11:02:38.708839+02:00",
+  "last_sync": "2026-12-12T11:17:34.371723+02:00",
   "today": {
     "date": "12.12",
     "state": "parser_found",
-    "updated": "12.12.2026 11:02",
+    "updated": "12.12.2026 11:17",
     "captured_at": "2026-12-12T09:02:37.844458+02:00",
     "source_media_url": "https://hoe.com.ua/page/pogodinni-vidkljuchennja"
   },
   "tomorrow": {
     "date": "13.12",
     "state": "pending",
-    "updated": "12.12.2026 11:02",
+    "updated": "12.12.2026 11:17",
     "captured_at": null,
     "source_media_url": null
   }
