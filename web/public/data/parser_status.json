@@ -1,17 +1,17 @@
 {
-  "last_sync": "2026-12-27T21:02:59.285806+02:00",
+  "last_sync": "2026-12-27T21:17:40.633062+02:00",
   "today": {
     "date": "27.12",
     "state": "no_outages_fallback",
-    "updated": "27.12.2026 21:02",
+    "updated": "27.12.2026 21:17",
     "captured_at": null,
     "source_media_url": null
   },
   "tomorrow": {
     "date": "28.12",
-    "state": "pending",
-    "updated": "27.12.2026 21:02",
-    "captured_at": null,
-    "source_media_url": null
+    "state": "parser_found",
+    "updated": "27.12.2026 21:17",
+    "captured_at": "2026-12-27T21:17:37.188758+02:00",
+    "source_media_url": "https://hoe.com.ua/page/pogodinni-vidkljuchennja"
   }
 }
