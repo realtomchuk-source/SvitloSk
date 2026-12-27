@@ -1,16 +1,16 @@
 {
-  "last_sync": "2026-12-27T03:10:03.750423+02:00",
+  "last_sync": "2026-12-27T06:02:45.090601+02:00",
   "today": {
     "date": "27.12",
     "state": "no_outages_fallback",
-    "updated": "27.12.2026 03:10",
+    "updated": "27.12.2026 06:02",
     "captured_at": null,
     "source_media_url": null
   },
   "tomorrow": {
     "date": "28.12",
     "state": "pending",
-    "updated": "27.12.2026 03:10",
+    "updated": "27.12.2026 06:02",
     "captured_at": null,
     "source_media_url": null
   }
