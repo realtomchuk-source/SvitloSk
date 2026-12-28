@@ -1,16 +1,16 @@
 {
-  "last_sync": "2026-12-28T23:17:39.664886+02:00",
+  "last_sync": "2026-12-28T23:32:45.779240+02:00",
   "today": {
     "date": "28.12",
     "state": "parser_found",
-    "updated": "28.12.2026 23:17",
+    "updated": "28.12.2026 23:32",
     "captured_at": "2026-12-27T21:17:37.188758+02:00",
     "source_media_url": "https://hoe.com.ua/page/pogodinni-vidkljuchennja"
   },
   "tomorrow": {
     "date": "29.12",
     "state": "parser_found",
-    "updated": "28.12.2026 23:17",
+    "updated": "28.12.2026 23:32",
     "captured_at": "2026-12-28T21:17:42.698734+02:00",
     "source_media_url": "https://hoe.com.ua/page/pogodinni-vidkljuchennja"
   }
